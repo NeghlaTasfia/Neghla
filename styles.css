@@ -39,3 +39,54 @@ nav .menu{
   align-items: center;
   margin: 0px left;
 }
+
+.many {
+background-image: url(assets/hero-bg.png);
+width: 1600px;
+height: 650px;
+text-align: center;
+padding-top: 150px;
+gap:60px;
+}
+.white{
+  color: white;
+  font-size:80px;
+}
+.green {
+  color: green;
+  font-size:80px;
+}
+.hero{
+  font-size:20px;
+  font-weight: 100;
+  color: white;
+
+}
+.btnn{
+  background-color: green;
+  color: white;
+  width: 200px;
+  height: 50px;
+  font-size: 15;
+  font-weight:600;
+  
+}
+.btns{
+  background: transparent;
+  color: white;
+  width: 200px;
+  height: 50px;
+  font-size: 15;
+  font-weight:500;
+}
+
+.upp {
+  background-color: white;
+  color: green;
+ width:280px;
+ height:50px;
+ font-size: 32;
+ font-weight:600;
+ border-radius: 20px;
+}
+ 
