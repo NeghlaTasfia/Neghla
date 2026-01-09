@@ -1,0 +1,41 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.logo{
+  height: 30 px;
+}
+
+.btn{
+  background-color: green;
+  border: none;
+  padding: 15px 18px;
+  border-radius: 5px;
+  margin-left: 210px;
+  color: white;
+}
+
+
+header{
+  background-color:white;
+
+}
+nav {
+  width: 75%;
+  max-width: 1600 px;
+  margin: 0px auto;
+  margin-left: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .menu{
+  display: flex;
+  list-style-type: none;
+  gap: 55px;
+  text-decoration: none;
+  align-items: center;
+  margin: 0px left;
+}
