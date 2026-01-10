@@ -47,6 +47,7 @@ height: 650px;
 text-align: center;
 padding-top: 150px;
 gap:60px;
+justify-content: center;
 }
 .white{
   color: white;
