@@ -168,5 +168,30 @@ gap:60px;
   color: black;
   background-color: aqua;
 }
+.end {
+  width:1600px;
+  height: 350px;
+  padding-top: 120px;
+  padding-left: 120px;
+  padding-right: 120px;
+  margin-top: 120px;
+  justify-content:space-between;
+  display: flex;
+}
+.last {
+  width: 1360px;
+  height: 54px;
+  justify-content: center;
+ align-items:center;
+ text-align: center;
+ display: inline-block;
+
+}
+.line {
+  max-width: 1200px;
+  justify-content: center;
+  align-items: center;
+  margin: 16px auto;
+}
 
  
